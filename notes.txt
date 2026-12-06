@@ -1,0 +1,115 @@
+HVAC FUNDAMENTALS - COURSE NOTES
+Module 3: Refrigerants and the Refrigeration Cycle
+
+1. THE REFRIGERATION CYCLE
+
+Every air conditioning system moves heat rather than creating cold. The
+cycle has four main components:
+
+- Compressor: raises the pressure and temperature of the refrigerant vapour.
+  Located in the outdoor unit. Draws the most power of any component.
+- Condenser: releases heat to the outside air. The refrigerant changes from
+  a hot gas to a warm liquid here.
+- Metering device: drops the pressure sharply. Common types are the fixed
+  orifice, the capillary tube, and the thermostatic expansion valve (TXV).
+- Evaporator: absorbs heat from indoor air. The refrigerant boils back into
+  a vapour. Located in the indoor air handler.
+
+The refrigerant returns to the compressor and the cycle repeats.
+
+
+2. COMMON REFRIGERANTS
+
+R-22 (HCFC): the old standard for residential systems. Production and import
+was phased out in the United States on 1 January 2020 under the Montreal
+Protocol. Existing systems may still be serviced with recovered or stockpiled
+R-22, which is expensive. Ozone depletion potential is 0.055.
+
+R-410A (HFC): the common replacement for R-22 in residential split systems.
+Zero ozone depletion potential. Operates at roughly 50 to 70 percent higher
+pressure than R-22, so it requires equipment rated for it. Global warming
+potential is 2088. R-410A is a near-azeotropic blend and should always be
+charged as a liquid.
+
+R-32: a single-component refrigerant with a global warming potential of 675,
+much lower than R-410A. Mildly flammable, classified A2L. Increasingly used
+in new equipment.
+
+R-454B: an A2L blend with a global warming potential of around 466. Being
+adopted as the R-410A replacement in new residential equipment.
+
+IMPORTANT: never mix refrigerants in a system. A system charged with the
+wrong refrigerant must be recovered, evacuated, and recharged correctly.
+
+
+3. SUPERHEAT AND SUBCOOLING
+
+Superheat is the temperature of the refrigerant vapour above its boiling
+point at that pressure. It is measured at the suction line near the
+compressor. Typical target for a fixed orifice system is 8 to 12 degrees
+Fahrenheit at the evaporator.
+
+Low superheat suggests the evaporator is being overfed, which risks liquid
+refrigerant returning to the compressor. This is called flooding and it
+destroys compressors.
+
+High superheat suggests the system is undercharged or there is a restriction.
+
+Subcooling is the temperature of the liquid refrigerant below its condensing
+temperature. It is measured at the liquid line leaving the condenser.
+Typical target for a TXV system is 10 to 15 degrees Fahrenheit.
+
+On a TXV system, charge by subcooling. On a fixed orifice system, charge by
+superheat.
+
+
+4. AIRFLOW
+
+The standard design airflow for residential cooling is 400 cubic feet per
+minute per ton of capacity. In humid climates this is often reduced to
+350 CFM per ton to improve moisture removal.
+
+One ton of cooling equals 12,000 BTU per hour.
+
+Low airflow causes the evaporator coil to run colder than designed, which can
+freeze the coil and lower capacity. The most common causes are a dirty
+filter, a dirty evaporator coil, undersized ductwork, and a failing blower
+motor.
+
+Static pressure should be measured across the air handler. Most residential
+equipment is rated for 0.5 inches of water column total external static
+pressure. Readings above 0.8 are a sign of serious duct restriction.
+
+
+5. EFFICIENCY RATINGS
+
+SEER stands for Seasonal Energy Efficiency Ratio and measures cooling
+efficiency over a season. Higher is better.
+
+SEER2 replaced SEER in the United States on 1 January 2023. It uses a higher
+external static pressure in testing, so SEER2 numbers are typically about
+4.5 percent lower than the old SEER number for the same equipment.
+
+The current minimum for split system air conditioners is 13.4 SEER2 in the
+northern region and 14.3 SEER2 in the southern region.
+
+HSPF measures heating efficiency for heat pumps. EER measures efficiency at
+a single fixed operating condition rather than across a season.
+
+
+6. COMMON SERVICE FAULTS
+
+Frozen evaporator coil: almost always low airflow or low refrigerant charge.
+Check the filter first, then measure airflow, then check charge.
+
+Compressor short cycling: can be caused by an oversized system, a low
+pressure switch tripping, a dirty condenser, or a failing capacitor.
+
+Water leaking from the indoor unit: usually a blocked condensate drain line.
+Clear the line and check the drain pan and the float switch.
+
+Warm air from the vents while the outdoor unit runs: check for a failed
+capacitor, a tripped high pressure switch, or a loss of charge.
+
+Always recover refrigerant properly. Venting refrigerant to the atmosphere
+is illegal under Section 608 of the Clean Air Act.
